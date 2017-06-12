@@ -43,8 +43,8 @@ sudo adduser teamcity
 sudo chown -R teamcity:teamcity /usr/local/java/TeamCity
 ```
 
-Install TeamCity Server Service
--------------------------------
+Install TeamCity Service
+------------------------
 
 ```
 sudo wget https://gist.githubusercontent.com/tdiesler/853b241ea7937f79d72b1d9c9addcd5a/raw/9e91cd904618232a0b3750fa48a18c2c9a53ddef/teamcity.service -O /usr/lib/systemd/system/teamcity.service
