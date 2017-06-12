@@ -47,10 +47,25 @@ Install TeamCity Service
 ------------------------
 
 ```
-sudo wget https://gist.githubusercontent.com/tdiesler/853b241ea7937f79d72b1d9c9addcd5a/raw/9e91cd904618232a0b3750fa48a18c2c9a53ddef/teamcity.service -O /usr/lib/systemd/system/teamcity.service
+sudo wget https://gist.githubusercontent.com/tdiesler/853b241ea7937f79d72b1d9c9addcd5a/raw/9e91cd904618232a0b3750fa48a18c2c9a53ddef/teamcity.service \
+-O /usr/lib/systemd/system/teamcity.service
 
 sudo systemctl daemon-reload
 sudo systemctl start teamcity
 ```
 
 Setup via Web UI
+----------------
+
+http://52.214.125.98:8111
+
+Install TeamCity GitHub Plugin
+------------------------------
+
+Taken from https://blog.jetbrains.com/teamcity/2013/02/automatically-building-pull-requests-from-github-with-teamcity[Automatically Building Pull Requests from GitHub].
+
+```
+wget http://teamcity.jetbrains.com/guestAuth/repository/download/bt398/lastest.lastSuccessful/teamcity.github.zip
+sudo cp teamcity.github.zip /usr//local/java/TeamCity/.BuildServer/plugins
+sudo systemctl restart teamcity
+```
