@@ -51,6 +51,7 @@ sudo wget https://gist.githubusercontent.com/tdiesler/853b241ea7937f79d72b1d9c9a
 -O /usr/lib/systemd/system/teamcity.service
 
 sudo systemctl daemon-reload
+sudo systemctl enable teamcity
 sudo systemctl start teamcity
 ```
 
